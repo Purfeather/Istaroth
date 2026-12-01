@@ -10,6 +10,12 @@
 
 伊斯塔露由独立开发者维护，与米哈游（miHoYo／HoYoverse）及其关联公司没有隶属、合作、授权或背书关系。工具会把组件加载到游戏里，使用它可能导致游戏异常或账号受限，包括封禁。[使用风险声明](docs/DISCLAIMER.md)
 
+## 界面展示
+
+| 暂停状态预览 | 已启用状态截图 |
+| --- | --- |
+| [![伊斯塔露暂停状态，展示游戏内菜单与上方状态栏](docs/istaroth-menu-paused.png)](docs/istaroth-menu-paused.png) | [![伊斯塔露已启用，正在监听对话，展示游戏内菜单与上方状态栏](docs/istaroth-menu-enabled.png)](docs/istaroth-menu-enabled.png) |
+
 ## 第一次怎么用？
 
 1. **解压。** 先退出原神。把下载的 ZIP 完整解压到一个新文件夹，例如桌面的“伊斯塔露”。把解压出的七个文件放在一起。**请勿放进原神安装目录或它的子文件夹。**
